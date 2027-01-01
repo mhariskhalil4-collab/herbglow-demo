@@ -4,6 +4,12 @@ A demo e-commerce store for a skincare brand, built by Muhammad Haris Khalil. Th
 
 **Live demo:** https://herbglow-store.vercel.app
 
+## Screenshots
+
+| Desktop View | Mobile View |
+| :---: | :---: |
+| ![Desktop Home](screenshots/desktop-home.png) | ![Mobile Home](screenshots/mobile-home.png) |
+
 ## Features
 
 - Product catalog with categories and prices
@@ -14,6 +20,10 @@ A demo e-commerce store for a skincare brand, built by Muhammad Haris Khalil. Th
 ## Built with
 
 React · TypeScript · Tailwind CSS · Supabase
+
+## License
+
+MIT License — see [LICENSE](LICENSE).
 
 ## Contact
 
